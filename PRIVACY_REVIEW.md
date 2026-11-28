@@ -1,4 +1,4 @@
-# Privacy publication record — October 26, 2026
+# Privacy publication record — November 28, 2026
 
 The owner authorized fixing gaps and publishing the policy. The support team
 owns privacy/deletion requests; the owner reports no real school/family records
@@ -76,3 +76,12 @@ Store/Google Play acceptance. Native builds are still prepublication artifacts.
 - https://support.google.com/googleplay/android-developer/answer/13327111
 - https://developer.apple.com/app-store/app-privacy-details/
 - https://support.google.com/googleplay/android-developer/answer/10787469
+
+## November 28 revalidation before publication
+
+The application server still reports the same verified commit, with active
+privacy maintenance and backup timer. The scheduled November 28 backup completed
+successfully at 05:19 UTC for both databases. Routine log retention also reports
+success. October 26 build/device evidence remains historical; current store
+publication and physical phone readiness are not inferred from those results.
+The policy effective date is November 28, when publication is being completed.
