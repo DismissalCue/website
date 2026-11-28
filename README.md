@@ -1,40 +1,23 @@
-# Driveline Website
+# DismissalCue website
 
-Official website for [Driveline](https://dismissalcue.com) — Enterprise school pickup management platform.
+Official website for [DismissalCue](https://dismissalcue.com), operated by
+Dismissalcue LLC.
 
-## Pages
-
-| File | Description |
-|---|---|
-| `index.html` | Main landing page |
-| `privacy.html` | Privacy Policy |
+| File | Purpose |
+| --- | --- |
+| `index.html` | School pickup service overview |
+| `privacy.html` | Privacy policy |
+| `data-requests.html` | Account deletion, access and correction requests |
+| `PRIVACY_REVIEW.md` | Publication evidence and operational limits |
 | `CNAME` | Custom domain configuration |
 
-## About
+Parents explicitly check in for pickup. Authorized school staff coordinate
+classroom calls, supervised movement, physical handoff and reconciliation.
+Optional half-mile arrival reminders invite parents to open check-in; they do
+not check anyone in or authorize a release automatically.
 
-Driveline is an enterprise school pickup management platform that uses GPS geofencing to coordinate safe, efficient student releases. When parents arrive within your school's designated pickup zone, staff receive instant notifications — eliminating long car lines, reducing wait times, and ensuring every child goes home with the right person, every time.
+The site uses GitHub Pages. Changes merged into `main` publish automatically.
+Privacy requests: privacy@dismissalcue.com. Service help:
+support@dismissalcue.com.
 
-## Features
-
-- **GPS Geofencing:** Custom pickup zones with automatic parent detection
-- **Instant Staff Alerts:** Real-time notifications when parents arrive
-- **Authorized Pickup Only:** Per-child authorization lists
-- **Complete Audit Trail:** Full compliance documentation
-- **60% Faster Dismissal:** Prepare students before parents arrive
-- **Enterprise Security:** FERPA-compliant data handling
-
-## Deployment
-
-This site is hosted on GitHub Pages and automatically deployed when changes are pushed to the `main` branch.
-
-**Live Site:** https://dismissalcue.com
-
-## Contact
-
-- **Email:** hello@dismissalcue.com
-- **Support:** support@dismissalcue.com
-- **Website:** https://dismissalcue.com
-
-## Legal
-
-© 2026 Driveline. All rights reserved.
+Copyright 2026 Dismissalcue LLC.
