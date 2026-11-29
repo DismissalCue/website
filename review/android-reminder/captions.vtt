@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00.000 --> 00:04.900
+Synthetic reviewer demo. Notifications and background location start off.
+
+00:04.900 --> 00:09.000
+A notification explanation is followed by Android’s permission prompt.
+
+00:10.000 --> 00:15.900
+Precise location while using the app sets a temporary demo pickup region.
+
+00:16.000 --> 00:24.000
+A prominent disclosure explains optional background location and that reminders do not check anyone in.
+
+00:24.000 --> 00:40.000
+Android settings: Permissions, Location, then Allow all the time.
+
+00:40.000 --> 00:52.500
+Return to DismissalCue and start the background demo. The app reads two fresh simulated GPS fixes.
+
+00:52.500 --> 00:54.000
+The app moves to Home before the temporary geofence is monitored.
+
+00:54.000 --> 01:02.000
+Android delivers a labelled Demo · Near school notification.
+
+01:02.000 --> 01:05.300
+Tapping the notification opens parent pickup. Mia and Noah remain unchecked in.
